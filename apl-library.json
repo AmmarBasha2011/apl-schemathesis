@@ -1,0 +1,20 @@
+{
+  "name": "schemathesis",
+  "package": "schemathesis",
+  "version": "1.0.0",
+  "title": "مكتبة schemathesis — اختبار واجهات OpenAPI للغة APL",
+  "description": "اختبار واجهات OpenAPI. كلمات عربية للغة APL تلف حزمة schemathesis.",
+  "entry": "schemathesis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "schemathesis"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "schemathesis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-schemathesis"
+}
